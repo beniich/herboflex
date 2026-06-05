@@ -21,6 +21,7 @@ import InventoryVault from "./components/InventoryVault";
 import IncidentChat from "./components/IncidentChat";
 import HistoricalAnalytics from "./components/HistoricalAnalytics";
 import SecurityApiPortal from "./components/SecurityApiPortal";
+import GmailPortal from "./components/GmailPortal";
 import DisasterRecovery from "./components/DisasterRecovery";
 import Vulnerabilities from "./components/Vulnerabilities";
 import SiemThreatHunting from "./components/SiemThreatHunting";
@@ -28,6 +29,9 @@ import IsoControlFramework from "./components/IsoControlFramework";
 import UserAccessManagement from "./components/UserAccessManagement";
 import AuditEvidenceRepository from "./components/AuditEvidenceRepository";
 import ExecutiveDashboard from "./components/ExecutiveDashboard";
+import GlobalOverview from "./components/GlobalOverview";
+import AdvancedSensorConfig from "./components/AdvancedSensorConfig";
+import BotanyBank from "./components/BotanyBank";
 import { Device, AuditLog, ComplianceScore, Policy, Session } from "./types";
 import { 
   ShieldAlert, 
@@ -469,6 +473,7 @@ export default function App() {
                 {currentTab === "settings" && "Gestion d'Accès Logique"}
                 {currentTab === "translator" && "Traducteur Image, SVG & JSX"}
                 {currentTab === "api_portal" && "Portail API Développeur Sécurisé"}
+                {currentTab === "gmail" && "Messagerie & Communications Gmail API"}
                 {currentTab === "backup_restore" && "Simulation Center - Disaster Recovery"}
               </h2>
               <p className="text-xs text-emerald-350/75 mt-0.5 font-semibold leading-relaxed">
@@ -494,6 +499,7 @@ export default function App() {
                 {currentTab === "settings" && "Configurez le protocole MFA à 6 chiffres pour valider la clé d'association."}
                 {currentTab === "translator" && "Traduisez vos captures et maquettes d'interface en composants vectoriels et React (Tailwind v4.0)."}
                 {currentTab === "api_portal" && "Interface de test sandbox interactive pour les connexions machine-to-machine d'Herboferme."}
+                {currentTab === "gmail" && "Visualisation de l'inbox administrative et envoi de notifications d'incident de sécurité à chaud."}
                 {currentTab === "backup_restore" && "Simulateur interactif SOC-2 de restauration de sauvegarde d'archives à chaud."}
               </p>
             </div>
@@ -530,9 +536,19 @@ export default function App() {
             <ExecutiveDashboard />
           )}
 
+          {/* GLOBAL OVERVIEW MODULE */}
+          {currentTab === "global" && (
+            <GlobalOverview />
+          )}
+
           {/* VAULT INVENTORY MODULE */}
           {currentTab === "inventory" && (
             <InventoryVault />
+          )}
+
+          {/* BOTANY BANK MODULE */}
+          {currentTab === "botany_bank" && (
+            <BotanyBank />
           )}
 
           {/* DEVICE MANAGEMENT WORKSPACE */}
@@ -548,6 +564,11 @@ export default function App() {
                 isLoading={isLoading}
               />
             </div>
+          )}
+
+          {/* SENSOR CONFIGURATION MODULE */}
+          {currentTab === "sensor_config" && (
+            <AdvancedSensorConfig />
           )}
 
           {/* COMPLIANCE RETRIEVAL PANELS */}
@@ -656,6 +677,15 @@ export default function App() {
           {/* SECURE API DEVELOPER PORTAL */}
           {currentTab === "api_portal" && (
             <SecurityApiPortal />
+          )}
+
+          {/* GMAIL API MESSAGING BOX */}
+          {currentTab === "gmail" && (
+            <GmailPortal 
+              session={session} 
+              setSession={setSession} 
+              triggerNotification={triggerNotification} 
+            />
           )}
 
           {/* DISASTER RECOVERY SIMULATION CENTER */}

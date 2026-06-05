@@ -172,7 +172,7 @@ export default function PerformanceMetrics() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch my-2">
         
         {/* LEFT CARD: REQUEST LATENCY (MS) */}
-        <div className="lg:col-span-5 bg-slate-950/45 backdrop-blur-xl rounded-2xl border border-teal-500/15 shadow-2xl flex flex-col justify-between overflow-hidden relative">
+        <div className="lg:col-span-5 glass-panel glow-emerald flex flex-col justify-between overflow-hidden relative">
           <div className="absolute top-0 right-0 w-32 h-32 bg-teal-500/5 blur-[50px] rounded-full pointer-events-none" />
           
           {/* Windows/Mac OS tab controls bar */}
@@ -303,7 +303,7 @@ export default function PerformanceMetrics() {
         </div>
 
         {/* MIDDLE DIAL: SYSTEM HEARTBEAT */}
-        <div className="lg:col-span-2 flex flex-col items-center justify-center p-3.5 rounded-2xl bg-[#01090f]/75 border border-slate-900 shadow-xl relative min-h-[300px]">
+        <div className="lg:col-span-2 glass-panel p-6 glow-emerald flex flex-col items-center justify-center text-center relative min-h-[300px]">
           <span className="text-[10px] font-mono text-slate-400 uppercase tracking-widest font-black mb-6 hover:text-teal-300 transition-colors">
             System Heartbeat
           </span>
@@ -345,10 +345,10 @@ export default function PerformanceMetrics() {
               />
             </svg>
 
-            {/* Deep dark central node glass hub */}
-            <div className="w-24 h-24 rounded-full bg-slate-950/90 border border-teal-500/25 flex flex-col items-center justify-center z-10 shadow-[0_0_20px_rgba(20,184,166,0.15)] select-none">
+            {/* Deep dark central node glass hub / heartbeat-ring */}
+            <div className="w-24 h-24 rounded-full bg-slate-950/90 border border-teal-550/30 flex flex-col items-center justify-center z-10 heartbeat-ring select-none">
               <span className="text-[8px] font-mono text-slate-400 tracking-widest font-extrabold uppercase leading-none">STATUS:</span>
-              <p className="text-[13px] font-black text-teal-400 tracking-wider font-mono mt-1 drop-shadow-[0_0_6px_#14b8a6]">
+              <p className="text-[14px] font-black text-glow-emerald tracking-wider font-mono mt-1">
                 HEALTHY
               </p>
               
@@ -369,7 +369,7 @@ export default function PerformanceMetrics() {
         </div>
 
         {/* RIGHT CARD: DATABASE THROUGHPUT (OPS/S) */}
-        <div className="lg:col-span-5 bg-slate-950/45 backdrop-blur-xl rounded-2xl border border-teal-500/15 shadow-2xl flex flex-col justify-between overflow-hidden relative">
+        <div className="lg:col-span-5 glass-panel glow-blue flex flex-col justify-between overflow-hidden relative">
           <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-505/5 blur-[50px] rounded-full pointer-events-none" />
           
           <div className="bg-slate-950/50 border-b border-slate-900/50 px-4 py-3 flex items-center justify-between">

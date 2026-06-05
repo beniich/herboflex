@@ -24,7 +24,7 @@ export default function VendorRiskMonitor() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
         
         {/* AWS CARD */}
-        <div className="glass-card p-5 rounded-2xl relative group overflow-hidden border border-emerald-500/15 transition-all hover:border-emerald-500/30">
+        <div className="glass-panel glow-emerald p-5 rounded-2xl relative group overflow-hidden transition-all">
           <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-350"></div>
           
           <div className="flex items-center justify-between mb-5 relative z-10">
@@ -84,7 +84,7 @@ export default function VendorRiskMonitor() {
         </div>
 
         {/* MONGO DB ATLAS CARD */}
-        <div className="glass-card p-5 rounded-2xl relative group overflow-hidden border border-emerald-500/15 transition-all hover:border-emerald-500/30">
+        <div className="glass-panel glow-blue p-5 rounded-2xl relative group overflow-hidden transition-all">
           <div className="absolute inset-0 bg-gradient-to-br from-amber-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-350"></div>
           
           <div className="flex items-center justify-between mb-5 relative z-10">
@@ -144,7 +144,7 @@ export default function VendorRiskMonitor() {
         </div>
 
         {/* GITHUB CARD */}
-        <div className="glass-card p-5 rounded-2xl relative group overflow-hidden border border-emerald-500/15 transition-all hover:border-emerald-500/30">
+        <div className="glass-panel glow-emerald p-5 rounded-2xl relative group overflow-hidden transition-all">
           <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-350"></div>
           
           <div className="flex items-center justify-between mb-5 relative z-10">

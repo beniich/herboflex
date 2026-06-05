@@ -49,4 +49,5 @@ export interface Session {
   mfaVerified: boolean;
   failedAttempts: number;
   lockoutUntil: number;
+  googleToken?: string;
 }

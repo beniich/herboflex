@@ -693,10 +693,12 @@ export default function ExecutiveDashboard() {
               </div>
 
               {/* Outside Fence structure lines */}
-              <line x1="20" y1="120" x2="310" y2="30" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
-              <line x1="310" y1="30" x2="710" y2="190" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
-              <line x1="710" y1="190" x2="490" y2="280" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
-              <line x1="490" y1="280" x2="20" y2="120" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
+              <svg className="absolute inset-0 w-full h-full pointer-events-none">
+                <line x1="20" y1="120" x2="310" y2="30" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
+                <line x1="310" y1="30" x2="710" y2="190" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
+                <line x1="710" y1="190" x2="490" y2="280" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
+                <line x1="490" y1="280" x2="20" y2="120" stroke="rgba(67,100,117,0.35)" strokeWidth="1.5" />
+              </svg>
 
               {/* Active Fence Alert labels */}
               <div className="absolute left-[38%] top-[12%] text-[#5e7e8b] font-mono text-[8.5px] font-black uppercase tracking-wider">Perimeter Fence North</div>

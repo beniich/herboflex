@@ -347,20 +347,6 @@ export default function SecurityApiPortal() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="bg-black/40 border border-indigo-950 p-4 rounded-xl flex flex-col gap-3">
-          <span className="text-xs font-mono text-indigo-300 font-bold">REQUEST BODY (RAW JSON)</span>
-          <textarea 
-            className="w-full h-32 bg-black text-emerald-400 font-mono text-xs p-3 rounded-lg border border-indigo-900 focus:outline-none"
-            defaultValue={JSON.stringify({ username: "alex_ciso", key_proof_token: "sha256_..." }, null, 2)}
-          />
-          <button 
-            onClick={runRequestSim}
-            className="bg-pink-500 hover:bg-pink-400 text-black py-2.5 rounded-xl font-bold text-xs flex items-center justify-center gap-2"
-          >
-            <Send className="w-4 h-4" /> Enfiler la Requête
-          </button>
-        </div>
-
         <div className="bg-black/60 border border-indigo-950 p-4 rounded-xl flex flex-col gap-3">
           <span className="text-xs font-mono text-indigo-300 font-bold">RESPONSE OUTPUT</span>
           <pre className="w-full h-44 bg-black/80 text-teal-400 font-mono text-xs p-3 rounded-lg border border-[#06b6d4]/20 overflow-auto">
@@ -368,6 +354,736 @@ export default function SecurityApiPortal() {
           </pre>
         </div>
       </div>
+    </div>
+  );
+}`
+  },
+  {
+    id: "enterprise-os",
+    name: "Herboferme Enterprise OS (SPA)",
+    category: "Architecture & Gouvernance (A.5)",
+    description: "Système d'exploitation d'entreprise unifié regroupant l'ingestion de télémétries, le moteur logique IoT et le suivi de conformité réglementaire.",
+    colorPalette: {
+      accent: "#10b981 (Cyber Emerald)",
+      secondary: "#3b82f6 (Quantum Blue)",
+      background: "#020617 (Obsidian Deep)",
+      text: "#e2e8f0 (Slate Light)"
+    },
+    svgCode: `<svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Obsidian Shell -->
+  <rect width="800" height="500" rx="20" fill="#020617" stroke="#10b981" stroke-width="2"/>
+  <rect x="2" y="2" width="796" height="42" fill="#090d1f" rx="18" />
+  <circle cx="24" cy="23" r="5" fill="#ef4444"/>
+  <circle cx="39" cy="23" r="5" fill="#f59e0b"/>
+  <circle cx="54" cy="23" r="5" fill="#10b981"/>
+  <text x="85" y="28" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="bold">HERBOFERME ENTERPRISE OS v4.1 // SECURE_KMS_ONLINE</text>
+
+  <!-- Left Sidebar Mock -->
+  <rect x="15" y="60" width="160" height="420" rx="12" fill="#090d1f" stroke="#1e293b" stroke-width="1"/>
+  <text x="30" y="90" fill="#10b981" font-family="sans-serif" font-weight="extrabold" font-size="12">MODULES</text>
+  <rect x="23" y="110" width="144" height="30" rx="6" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-width="0.5"/>
+  <text x="35" y="129" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="bold">1. Analytics</text>
+  <text x="35" y="165" fill="#64748b" font-family="sans-serif" font-size="11">2. IoT Logic</text>
+  <text x="35" y="201" fill="#64748b" font-family="sans-serif" font-size="11">3. Calendar</text>
+  <text x="35" y="237" fill="#64748b" font-family="sans-serif" font-size="11">4. Sustainability</text>
+  <text x="35" y="273" fill="#64748b" font-family="sans-serif" font-size="11">5. Compliance</text>
+
+  <!-- Main View Area -->
+  <rect x="190" y="60" width="595" height="420" rx="12" fill="#0b0f19" stroke="#1e293b" stroke-width="1"/>
+  
+  <!-- Interactive Doughnut & Soil health -->
+  <g transform="translate(210, 80)">
+    <!-- Header -->
+    <text x="0" y="20" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="16">Tableau de Bord Holistique</text>
+    <text x="0" y="38" fill="#64748b" font-family="monospace" font-size="10">CO2 OFFSET: 120 TONS // RENEWABLE: 90%</text>
+
+    <!-- Round Gauge Mock -->
+    <circle cx="120" cy="150" r="60" fill="none" stroke="#1e293b" stroke-width="12"/>
+    <circle cx="120" cy="150" r="60" fill="none" stroke="#10b981" stroke-width="12" stroke-dasharray="280 100"/>
+    <text x="120" y="148" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="black" font-size="20">92%</text>
+    <text x="120" y="165" text-anchor="middle" fill="#10b981" font-family="sans-serif" font-weight="bold" font-size="9">IRRIGATION</text>
+
+    <!-- Side Soil Card -->
+    <rect x="240" y="70" width="310" height="150" rx="10" fill="#090d1f" stroke="#1e293b" stroke-width="1"/>
+    <text x="260" y="100" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="12">Soil Diagnostics</text>
+    <text x="260" y="125" fill="#38bdf8" font-family="monospace" font-size="10">> Moisture Level: Optimal</text>
+    <text x="260" y="145" fill="#10b981" font-family="monospace" font-size="10">> Nutrient Content: Stable</text>
+    <text x="260" y="165" fill="#a7f3d0" font-family="monospace" font-size="10">> Microbial Activity: High</text>
+  </g>
+
+  <!-- Vector Grid Graph lines -->
+  <path d="M 210 390 L 760 390" stroke="#1e293b" stroke-width="1"/>
+  <path d="M 210 300 Q 300 370 420 310 T 600 350 T 760 320" stroke="#38bdf8" stroke-width="3" fill="none" stroke-opacity="0.8"/>
+  <path d="M 210 320 Q 330 280 450 360 T 580 300 T 760 340" stroke="#10b981" stroke-width="1.5" fill="none" stroke-dasharray="4"/>
+</svg>`,
+    jsxCode: `import React, { useState } from "react";
+import { 
+  BarChart3, 
+  Cpu, 
+  Calendar, 
+  Leaf, 
+  FileCheck, 
+  Thermometer, 
+  Droplets, 
+  Wind, 
+  Save, 
+  Check, 
+  AlertTriangle, 
+  Sparkles,
+  FolderLock
+} from "lucide-react";
+
+export default function HerbofermeEnterpriseOS() {
+  const [activeTab, setActiveTab] = useState("analytics");
+  
+  // Analytics State
+  const [selectedSensor, setSelectedSensor] = useState({ temp: true, hum: true });
+  
+  // Logic Engine Rules State
+  const [tempThreshold, setTempThreshold] = useState(28.5);
+  const [humThreshold, setHumThreshold] = useState(45.0);
+  const [selectedMqttSource, setSelectedMqttSource] = useState("greenhouse1");
+  const [ruleSaveMessage, setRuleSaveMessage] = useState("");
+
+  // Compliance Calendar Events State
+  const [events, setEvents] = useState([
+    { day: 10, title: "SOC 2 Type II Auditeur", type: "audit", detail: "Visite annuelle d'audit du registre logique" },
+    { day: 15, title: "Stress Test Restauration", type: "backup", detail: "Restauration d'archives à chaud" },
+    { day: 22, title: "Vérification Clefs KMS", type: "compliance", detail: "Rotation des secrétariats de chiffrement" }
+  ]);
+  const [hoveredEvent, setHoveredEvent] = useState(null);
+
+  // Sustainability Metrics State
+  const [soilHealth, setSoilHealth] = useState({
+    moisture: "Optimal (64.2%)",
+    nutrients: "N-P-K Stable",
+    activity: "Excellente (94/100)"
+  });
+
+  // Compliance Reports List State
+  const [reports, setReports] = useState([
+    { id: "AR-2450", type: "ISO 27001 Concept Part 1", date: "2026-05-12", status: "Vérifié", author: "CISO Office" },
+    { id: "AR-2451", type: "Rapport SOC 2 Type II", date: "2026-06-01", status: "Vérifié", author: "Audit Bureau" },
+    { id: "AR-2452", type: "Analyse d'Intégrité d'Irrigation", date: "2026-06-03", status: "En Cours", author: "System automatise" }
+  ]);
+  const [showModal, setShowModal] = useState(false);
+  const [newReportType, setNewReportType] = useState("ISO 27001");
+  const [newReportRange, setNewReportRange] = useState("Dernier mois");
+
+  const saveRuleSim = () => {
+    setRuleSaveMessage("Sauvegarde en cours...");
+    setTimeout(() => {
+      setRuleSaveMessage("Moteur d'alerte mis à jour avec succès sur le broker MQTT !");
+      setTimeout(() => setRuleSaveMessage(""), 4000);
+    }, 800);
+  };
+
+  const createReportSim = () => {
+    const id = "AR-" + Math.floor(1000 + Math.random() * 9000);
+    const date = new Date().toISOString().split("T")[0];
+    const newRep = {
+      id,
+      type: newReportType + " - " + newReportRange,
+      date,
+      status: "Vérif-IA",
+      author: "CISO Office"
+    };
+    setReports([newRep, ...reports]);
+    setShowModal(false);
+  };
+
+  return (
+    <div className="bg-[#020617] text-[#e2e8f0] font-sans p-6 rounded-3xl border border-emerald-950/40 relative overflow-hidden flex flex-col gap-6 shadow-2xl" id="enterprise-os-embedded">
+      
+      {/* Decorative neon blobs */}
+      <div className="absolute top-0 right-0 w-80 h-80 bg-emerald-500/5 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-60 h-60 bg-blue-500/5 rounded-full blur-[80px] pointer-events-none" />
+
+      {/* Header Bar */}
+      <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pb-4 border-b border-slate-805/30 z-10">
+        <div>
+          <span className="text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2.5 py-1 rounded-lg font-black uppercase tracking-wider">
+            Système d'Exploitation Unifié d'Herboferme-OS
+          </span>
+          <h1 className="text-xl font-black text-white mt-2 flex items-center gap-2">
+            <span>Enterprise OS</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-400 font-serif">
+              Cyber-Agri Dashboard
+            </span>
+          </h1>
+        </div>
+
+        {/* Horizontal Navigation Pins */}
+        <div className="flex bg-slate-900/60 border border-slate-800/50 p-1.5 rounded-2xl gap-1.5 select-none text-xs w-full md:w-auto overflow-x-auto">
+          {[
+            { id: "analytics", label: "Analytics", icon: BarChart3 },
+            { id: "logic", label: "IoT Logic", icon: Cpu },
+            { id: "calendar", label: "Calendar", icon: Calendar },
+            { id: "sustainability", label: "Sustainability", icon: Leaf },
+            { id: "compliance", label: "Compliance Center", icon: FileCheck }
+          ].map((item) => {
+            const Icon = item.icon;
+            const isActive = activeTab === item.id;
+            return (
+              <button
+                key={item.id}
+                onClick={() => setActiveTab(item.id)}
+                className={\`flex items-center gap-2 px-4 py-2 rounded-xl transition cursor-pointer shrink-0 font-bold \${
+                  isActive 
+                    ? "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 shadow-md" 
+                    : "text-slate-400 hover:text-white"
+                }\`}
+              >
+                <Icon className="w-4 h-4 shrink-0" />
+                <span>{item.label}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* PAGE CONTENT SWITCH */}
+      <div className="z-10 flex-1 min-h-[350px]">
+
+        {/* 1. ANALYTICS Tab */}
+        {activeTab === "analytics" && (
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 animate-fade-in">
+            {/* Sidebar Filters */}
+            <div className="md:col-span-3 bg-slate-900/35 border border-slate-808/30 rounded-2xl p-4 flex flex-col gap-4">
+              <span className="text-[10px] font-mono text-emerald-500 font-bold uppercase tracking-wider block border-b border-slate-800 pb-1.5">
+                Capteurs Physiques
+              </span>
+              <div className="flex flex-col gap-3">
+                <label className="flex items-center gap-2.5 text-xs text-slate-350 cursor-pointer font-semibold">
+                  <input 
+                    type="checkbox" 
+                    checked={selectedSensor.temp} 
+                    onChange={e => setSelectedSensor({ ...selectedSensor, temp: e.target.checked })}
+                    className="accent-emerald-500 w-3.5 h-3.5 rounded border-slate-700 bg-slate-900"
+                  />
+                  <Thermometer className="w-3.5 h-3.5 text-rose-400" />
+                  <span>Température de l'Air</span>
+                </label>
+                <label className="flex items-center gap-2.5 text-xs text-slate-350 cursor-pointer font-semibold">
+                  <input 
+                    type="checkbox" 
+                    checked={selectedSensor.hum} 
+                    onChange={e => setSelectedSensor({ ...selectedSensor, hum: e.target.checked })}
+                    className="accent-emerald-500 w-3.5 h-3.5 rounded border-slate-700 bg-slate-900"
+                  />
+                  <Droplets className="w-3.5 h-3.5 text-blue-400" />
+                  <span>Hygrométrie Ambiante</span>
+                </label>
+              </div>
+            </div>
+
+            {/* Visualizer Area */}
+            <div className="md:col-span-9 flex flex-col gap-4">
+              <div className="bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 h-60 relative flex flex-col justify-between">
+                <div className="flex justify-between items-center text-xs text-slate-400">
+                  <span className="font-semibold text-white">Analyseur de dérive temporelle</span>
+                  <span className="font-mono text-[10px] text-emerald-450">[24 heures actives]</span>
+                </div>
+                
+                {/* Visual rendering of custom line graph */}
+                <div className="flex-1 w-full relative flex items-end">
+                  <svg className="w-full h-full min-h-[120px]" viewBox="0 0 500 120" preserveAspectRatio="none">
+                    <line x1="0" y1="30" x2="500" y2="30" stroke="#1e293b" strokeDasharray="3" />
+                    <line x1="0" y1="60" x2="500" y2="60" stroke="#1e293b" strokeDasharray="3" />
+                    <line x1="0" y1="90" x2="500" y2="90" stroke="#1e293b" strokeDasharray="3" />
+                    
+                    {selectedSensor.temp && (
+                      <path 
+                        d="M 10 90 Q 80 40 150 70 T 300 25 T 450 65 T 490 85" 
+                        stroke="#f87171" 
+                        strokeWidth="2.5" 
+                        fill="none" 
+                      />
+                    )}
+
+                    {selectedSensor.hum && (
+                      <path 
+                        d="M 10 50 Q 120 75 220 30 T 380 90 T 490 40" 
+                        stroke="#60a5fa" 
+                        strokeWidth="1.5" 
+                        fill="none" 
+                        strokeDasharray="4 2"
+                      />
+                    )}
+                  </svg>
+                </div>
+
+                <div className="flex justify-between text-[9px] font-mono text-slate-500 pt-2 border-t border-slate-800/40">
+                  <span>SÉQUENCE 08:00</span>
+                  <span>12:00</span>
+                  <span>16:00</span>
+                  <span>20:00</span>
+                  <span>ACTUEL DE MINUIT</span>
+                </div>
+              </div>
+
+              {/* Warnings/Alerts Log */}
+              <div className="p-4 bg-amber-500/5 border border-amber-500/20 rounded-2xl flex items-center justify-between gap-4 text-xs font-semibold text-amber-300">
+                <div className="flex items-center gap-3">
+                  <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0" />
+                  <div>
+                    <h5 className="font-bold text-white uppercase tracking-wider text-[11px] mb-0.5">Écart de Température Identifié</h5>
+                    <p className="text-amber-300/80 font-medium">Débordement thermique anormal (31.4 °C) détecté à 10:45 AM dans la serre Zone-B.</p>
+                  </div>
+                </div>
+                <span className="text-[10px] font-mono font-bold bg-amber-500/25 px-2.5 py-1 rounded uppercase">CRITIQUE</span>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* 2. THE IOT LOGIC ENGINE Tab */}
+        {activeTab === "logic" && (
+          <div className="flex flex-col gap-6 animate-fade-in">
+            {/* Visual network routing flowchart nodes */}
+            <div className="flex flex-col md:flex-row items-center justify-between gap-4 bg-slate-950/40 border border-slate-800/50 p-6 rounded-3xl relative">
+              
+              {/* Node 1: Origin broker */}
+              <div className="bg-slate-900 border border-emerald-900/60 p-4 rounded-2xl w-full md:w-64 flex flex-col gap-3 shrink-0">
+                <span className="text-[10px] font-mono text-emerald-400 font-extrabold uppercase tracking-widest flex items-center gap-1.5 border-b border-emerald-900/40 pb-2">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+                  <span>Flux d'Entrée MQTT</span>
+                </span>
+                
+                <div className="flex flex-col gap-2">
+                  <button
+                    onClick={() => setSelectedMqttSource("greenhouse1")}
+                    className={\`text-left p-2.5 rounded-xl border transition text-xs font-bold flex flex-col gap-0.5 \${
+                      selectedMqttSource === "greenhouse1" 
+                        ? "bg-emerald-950/50 border-emerald-500/30 text-emerald-350" 
+                        : "bg-transparent border-transparent text-slate-400 hover:bg-slate-800/40"
+                    }\`}
+                  >
+                    <span>Serre Intelligente #1</span>
+                    <span className="text-[9px] text-slate-500 font-mono">Télémétrie d'Humidité</span>
+                  </button>
+                  <button
+                    onClick={() => setSelectedMqttSource("dryingroom")}
+                    className={\`text-left p-2.5 rounded-xl border transition text-xs font-bold flex flex-col gap-0.5 \${
+                      selectedMqttSource === "dryingroom" 
+                        ? "bg-emerald-950/50 border-emerald-500/30 text-emerald-350" 
+                        : "bg-transparent border-transparent text-slate-400 hover:bg-slate-800/40"
+                    }\`}
+                  >
+                    <span>Hangar de Séchage</span>
+                    <span className="text-[9px] text-slate-500 font-mono">Qualité de l'Air volatile</span>
+                  </button>
+                </div>
+              </div>
+
+              {/* Visual Connector Path */}
+              <div className="hidden md:flex flex-1 items-center justify-center font-bold text-xs" style={{ color: "#10b981" }}>
+                <span className="border-t border-dashed border-emerald-700/60 flex-1 px-4 text-center text-[10px] font-mono uppercase tracking-widest text-emerald-500/40">CONNEXION LoRa</span>
+                <span className="text-emerald-500 select-none">➤</span>
+              </div>
+
+              {/* Node 2: Conditions and Slider modifiers */}
+              <div className="bg-slate-900 border border-blue-900/60 p-4 rounded-2xl w-full md:w-80 flex flex-col gap-4">
+                <span className="text-[10px] font-mono text-blue-400 font-extrabold uppercase tracking-widest border-b border-blue-900/40 pb-2">
+                  Paramètres de Filtre Logique
+                </span>
+
+                {/* Temp range */}
+                <div className="flex flex-col gap-1.5">
+                  <div className="flex justify-between items-center text-xs">
+                    <span className="text-slate-300 font-bold">Alerte de Température:</span>
+                    <span className="text-blue-400 font-mono font-bold select-all">{tempThreshold} °C</span>
+                  </div>
+                  <input 
+                    type="range" 
+                    min="18" 
+                    max="45" 
+                    step="0.5" 
+                    value={tempThreshold}
+                    onChange={e => {
+                      setTempThreshold(parseFloat(e.target.value));
+                      setRuleSaveMessage("");
+                    }}
+                    className="accent-blue-505 h-1.5 w-full bg-slate-800 rounded-lg cursor-pointer"
+                  />
+                </div>
+
+                <div className="flex justify-center -my-2.5">
+                  <span className="bg-slate-800 border border-slate-705 px-3 py-0.5 text-[9px] rounded-full font-black text-slate-350 select-none">ET / LOGIQUE</span>
+                </div>
+
+                {/* Hum range */}
+                <div className="flex flex-col gap-1.5">
+                  <div className="flex justify-between items-center text-xs">
+                    <span className="text-slate-300 font-bold">Hygrométrie Minimale:</span>
+                    <span className="text-blue-400 font-mono font-bold select-all">{humThreshold} %</span>
+                  </div>
+                  <input 
+                    type="range" 
+                    min="25" 
+                    max="80" 
+                    step="1" 
+                    value={humThreshold}
+                    onChange={e => {
+                      setHumThreshold(parseInt(e.target.value, 10));
+                      setRuleSaveMessage("");
+                    }}
+                    className="accent-blue-505 h-1.5 w-full bg-slate-800 rounded-lg cursor-pointer"
+                  />
+                </div>
+              </div>
+
+              {/* Visual Connector Path */}
+              <div className="hidden md:flex flex-1 items-center justify-center font-bold text-xs" style={{ color: "#38bdf8" }}>
+                <span className="border-t border-dashed border-blue-700/60 flex-1" />
+                <span className="text-blue-400 select-none">➤</span>
+              </div>
+
+              {/* Node 3: Actions target */}
+              <div className="bg-slate-900 border border-indigo-900/60 p-4 rounded-2xl w-full md:w-68 flex flex-col gap-3">
+                <span className="text-[10px] font-mono text-indigo-400 font-extrabold uppercase tracking-widest border-b border-indigo-900/40 pb-2">
+                  Actionneur & Dispatcher
+                </span>
+                <div className="text-[10px] font-semibold flex flex-col gap-2">
+                  <div className="p-2 border border-slate-800 bg-slate-820/10 text-slate-300 rounded-lg flex items-center gap-2">
+                    <span className="w-1.5 h-1.5 bg-indigo-400 rounded-full shrink-0" />
+                    <span>Envoyer Gmail à l'Admin</span>
+                  </div>
+                  <div className="p-2 border border-slate-800 bg-slate-820/10 text-slate-300 rounded-lg flex items-center gap-2">
+                    <span className="w-1.5 h-1.5 bg-indigo-400 rounded-full shrink-0" />
+                    <span>Notification Mobile Push</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            {/* Rule execution trigger button area */}
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-805/30 pt-4">
+              <div className="text-xs text-slate-400 font-semibold text-center sm:text-left">
+                Configuration d'automates configurée selon l'annexe SOC-2 Type II "Moteurs de Gestion d'Alertes LoRa".
+              </div>
+              
+              <div className="flex items-center gap-4 shrink-0 w-full sm:w-auto justify-end">
+                {ruleSaveMessage && (
+                  <span className="text-xs font-bold text-emerald-400 flex items-center gap-1">
+                    <Check className="w-4 h-4 text-emerald-400" />
+                    <span>{ruleSaveMessage}</span>
+                  </span>
+                )}
+                <button
+                  onClick={saveRuleSim}
+                  className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-400 hover:from-emerald-500 hover:to-emerald-300 text-slate-950 font-black text-xs uppercase tracking-wider flex items-center gap-2 transition cursor-pointer shadow-lg shadow-emerald-500/10"
+                >
+                  <Save className="w-4 h-4" />
+                  <span>Sauvegarder la Règle</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* 3. COMPLIANCE CALENDAR Tab */}
+        {activeTab === "calendar" && (
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 animate-fade-in">
+            {/* Left big scheduler calendar */}
+            <div className="md:col-span-8 bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 flex flex-col gap-4">
+              <div className="flex justify-between items-center text-xs text-slate-350">
+                <button className="p-1 rounded bg-slate-800 text-slate-300 hover:text-white">&lt;</button>
+                <h4 className="font-extrabold text-sm uppercase text-slate-200">Juin 2026</h4>
+                <button className="p-1 rounded bg-slate-800 text-slate-300 hover:text-white">&gt;</button>
+              </div>
+
+              {/* Grid week titles */}
+              <div className="grid grid-cols-7 gap-2 text-center text-[10px] font-mono font-black text-slate-500 border-b border-slate-800 pb-2 select-none">
+                <span>DIM</span><span>LUN</span><span>MAR</span><span>MER</span><span>JEU</span><span>VEN</span><span>SAM</span>
+              </div>
+
+              {/* Calendar list of days */}
+              <div className="grid grid-cols-7 gap-2">
+                {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30].map(day => {
+                  const ev = events.find(e => e.day === day);
+                  return (
+                    <div 
+                      key={day}
+                      className={\`h-18 p-1.5 border border-slate-800/30 rounded-xl flex flex-col justify-between text-left relative transition duration-200 cursor-pointer hover:border-emerald-505/30 \${
+                        ev ? "bg-slate-900 border-emerald-900/40" : "bg-slate-950/10"
+                      }\`}
+                      onMouseEnter={() => ev && setHoveredEvent(ev)}
+                      onMouseLeave={() => setHoveredEvent(null)}
+                    >
+                      <span className="text-[10px] font-mono font-bold text-slate-500">{day}</span>
+                      {ev && (
+                        <div className={\`p-1 rounded text-[8px] font-black uppercase truncate tracking-wide \${
+                          ev.type === "audit" 
+                            ? "bg-rose-500/10 text-rose-300 border border-rose-500/20" 
+                            : ev.type === "backup" 
+                              ? "bg-blue-500/10 text-blue-300 border border-blue-500/20"
+                              : "bg-emerald-500/10 text-emerald-350 border border-emerald-500/20"
+                        }\`}>
+                          {ev.title.split(" ")[0]}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Right sidebar compliance events descriptions */}
+            <div className="md:col-span-4 bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 flex flex-col gap-4">
+              <span className="text-[10px] font-mono text-emerald-400 font-extrabold uppercase tracking-widest border-b border-slate-800 pb-2">
+                Jalons & Échéances SOC-2
+              </span>
+              
+              <div className="flex flex-col gap-3">
+                {events.map((ev, i) => (
+                  <div key={i} className="p-3 bg-[#010804] border border-slate-800/30 rounded-xl leading-relaxed flex flex-col gap-1 text-xs">
+                    <div className="flex justify-between items-center">
+                      <span className="font-black text-white">{ev.title}</span>
+                      <span className="text-[9px] font-mono text-emerald-400 font-black bg-emerald-950 px-1.5 py-0.2 rounded border border-emerald-900">
+                        Jour {ev.day}
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-slate-400 font-semibold">{ev.detail}</p>
+                  </div>
+                ))}
+              </div>
+
+              {hoveredEvent && (
+                <div className="mt-auto animate-fade-in p-3 rounded-xl bg-slate-950 text-[11px] leading-relaxed border border-emerald-505/30">
+                  <span className="text-emerald-400 font-black block uppercase tracking-wider mb-1">Focus Jalon</span>
+                  {hoveredEvent.title}: {hoveredEvent.detail}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* 4. SUSTAINABILITY Tab */}
+        {activeTab === "sustainability" && (
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 animate-fade-in text-xs">
+            {/* Soil health details (left column, 5 cols space) */}
+            <div className="md:col-span-5 bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 flex flex-col gap-4">
+              <span className="text-[10px] font-mono text-emerald-400 font-extrabold uppercase tracking-widest border-b border-emerald-900/40 pb-2 block">
+                Santé Organique du Sol
+              </span>
+              
+              <div className="flex flex-col gap-3">
+                <div className="flex justify-between items-center p-3.5 bg-slate-950/40 border border-slate-850 rounded-xl">
+                  <div className="flex items-center gap-2.5 font-bold text-slate-200">
+                    <span>Taux d'Humidité Moyen</span>
+                  </div>
+                  <span className="text-emerald-400 font-extrabold select-all">{soilHealth.moisture}</span>
+                </div>
+                
+                <div className="flex justify-between items-center p-3.5 bg-slate-950/40 border border-slate-850 rounded-xl">
+                  <div className="flex items-center gap-2.5 font-bold text-slate-200">
+                    <span>Contenu Nutritif Carboné</span>
+                  </div>
+                  <span className="text-emerald-400 font-extrabold select-all">{soilHealth.nutrients}</span>
+                </div>
+                
+                <div className="flex justify-between items-center p-3.5 bg-slate-950/40 border border-slate-850 rounded-xl">
+                  <div className="flex items-center gap-2.5 font-bold text-slate-205">
+                    <span>Activité Microbienne</span>
+                  </div>
+                  <span className="text-emerald-400 font-extrabold select-all">{soilHealth.activity}</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Water types donut mock & ESG counters (right column, 7 cols space) */}
+            <div className="md:col-span-7 flex flex-col gap-5 bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 relative justify-between">
+              
+              <div className="flex flex-col sm:flex-row gap-6 items-center">
+                <div className="relative w-36 h-36 flex items-center justify-center shrink-0">
+                  <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="38" stroke="#312e81" strokeWidth="8" fill="none" />
+                    <circle cx="50" cy="50" r="38" stroke="#10b981" strokeWidth="8" fill="none" strokeDasharray="238.76" strokeDashoffset="40" />
+                  </svg>
+                  <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
+                    <span className="text-lg font-black text-white">92%</span>
+                    <span className="text-[8px] font-mono text-slate-500 uppercase tracking-widest font-bold">OPTIMAL ESG</span>
+                  </div>
+                </div>
+
+                <div className="flex-1 flex flex-col gap-2 leading-relaxed text-xs">
+                  <h4 className="font-black text-white text-sm uppercase tracking-wide">Recyclage d'Irrigation</h4>
+                  <p className="text-slate-400 mt-1">L'agriculture sous-serre fermée réutilise les condensations de moiteurs, abaissant la consommation d'eaux d'irrigation de 92%.</p>
+                </div>
+              </div>
+
+              {/* Solid 3-grid stats rows */}
+              <div className="grid grid-cols-3 gap-3 border-t border-slate-800/60 pt-4 text-center">
+                <div className="p-2.5 bg-[#010804] border border-slate-850 rounded-2xl flex flex-col gap-1">
+                  <Leaf className="w-4 h-4 text-emerald-400 mx-auto" />
+                  <span className="text-[10px] text-slate-500 font-bold uppercase tracking-wider block">Offsets CO2</span>
+                  <span className="text-lg font-black text-white">120 T</span>
+                </div>
+                <div className="p-2.5 bg-[#010804] border border-slate-850 rounded-xl flex flex-col gap-1">
+                  <Sparkles className="w-4 h-4 text-emerald-400 mx-auto" />
+                  <span className="text-[10px] text-slate-500 font-bold uppercase tracking-wider block">Arbres</span>
+                  <span className="text-lg font-black text-white">1,500</span>
+                </div>
+                <div className="p-2.5 bg-[#010804] border border-slate-850 rounded-xl flex flex-col gap-1">
+                  <Wind className="w-4 h-4 text-sky-400 mx-auto" />
+                  <span className="text-[10px] text-slate-500 font-bold uppercase tracking-wider block">Énergie</span>
+                  <span className="text-lg font-black text-white">90%</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        )}
+
+        {/* 5. COMPLIANCE Tab */}
+        {activeTab === "compliance" && (
+          <div className="flex flex-col gap-5 animate-fade-in text-xs">
+            {/* Verification gauge row */}
+            <div className="bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+              <div className="flex flex-col gap-2">
+                <div className="flex justify-between items-center text-xs">
+                  <span className="font-extrabold text-white">Directives d'Audits SOC-2</span>
+                  <span className="text-emerald-400 font-bold">85% Validé</span>
+                </div>
+                <div className="w-full bg-slate-850 h-2 rounded-full overflow-hidden border border-slate-800">
+                  <div className="bg-emerald-500 h-full rounded-full" style={{ width: "85%" }} />
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-2">
+                <div className="flex justify-between items-center text-xs">
+                  <span className="font-extrabold text-white">Traçabilité du Registre Logique</span>
+                  <span className="text-blue-400 font-bold">78% Actif</span>
+                </div>
+                <div className="w-full bg-slate-850 h-2 rounded-full overflow-hidden border border-slate-800">
+                  <div className="bg-blue-500 h-full rounded-full" style={{ width: "78%" }} />
+                </div>
+              </div>
+            </div>
+
+            {/* Active generated report list */}
+            <div className="bg-slate-900/35 border border-slate-808/30 rounded-3xl p-5 flex flex-col gap-4">
+              <div className="flex justify-between items-center border-b border-slate-850 pb-3 gap-2">
+                <div>
+                  <h4 className="font-black text-white text-sm uppercase">Registre de Rapports d'Audits Compilés</h4>
+                </div>
+                <button
+                  onClick={() => setShowModal(true)}
+                  className="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs uppercase tracking-wider transition cursor-pointer shrink-0"
+                >
+                  Générer Nouveau
+                </button>
+              </div>
+
+              <div className="overflow-x-auto">
+                <table className="w-full text-left text-xs min-w-[500px]">
+                  <thead>
+                    <tr className="text-slate-500 border-b border-slate-800/60 pb-3 font-bold select-none">
+                      <th className="pb-3 text-[10px] tracking-wide font-mono uppercase">ID Identifiant</th>
+                      <th className="pb-3 text-[10px] tracking-wide font-mono uppercase">Type Normatif</th>
+                      <th className="pb-3 text-[10px] tracking-wide font-mono uppercase">Date</th>
+                      <th className="pb-3 text-[10px] tracking-wide font-mono uppercase">Signature Statut</th>
+                      <th className="pb-3 text-[10px] tracking-wide font-mono uppercase">Inspecteur</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {reports.map((rep) => (
+                      <tr 
+                        key={rep.id}
+                        className="border-b border-slate-850 hover:bg-slate-900/40 transition font-medium"
+                      >
+                        <td className="py-3 font-mono font-bold text-slate-300">{rep.id}</td>
+                        <td className="py-3 text-slate-200">{rep.type}</td>
+                        <td className="py-3 text-slate-400">{rep.date}</td>
+                        <td className="py-3">
+                          <span className="bg-emerald-500/15 text-emerald-350 border border-emerald-500/20 px-2 py-0.5 rounded text-[10px] font-black uppercase">
+                            {rep.status}
+                          </span>
+                        </td>
+                        <td className="py-3 text-slate-400">{rep.author}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        )}
+
+      </div>
+
+      {/* FOOTER METRIC NOTE */}
+      <div className="border-t border-slate-805/30 pt-4 flex items-center justify-between text-[11px] text-slate-500 font-mono z-10">
+        <span className="flex items-center gap-1">
+          <FolderLock className="w-3.5 h-3.5 text-emerald-600" />
+          <span>Certifié conforme aux exigences SOC-2 Type II (Norme A.12) &amp; ISO 27001 Annexes</span>
+        </span>
+        <span>SHA-256 SCELLÉ</span>
+      </div>
+
+      {/* POPUP MODAL COMPILE GENERATION REPORT */}
+      {showModal && (
+        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="bg-[#020a04] border border-emerald-500/30 rounded-3xl p-6 max-w-sm w-full shadow-2xl text-left flex flex-col gap-4">
+            <h4 className="text-base font-black text-white uppercase tracking-wider text-center flex items-center gap-2 justify-center">
+              <Sparkles className="w-5 h-5 text-emerald-400 animate-pulse" />
+              <span>Compiler Rapport</span>
+            </h4>
+            
+            <p className="text-xs text-slate-400 leading-normal font-semibold text-center mt-1">
+              Assemble en temps réel un fichier de preuves intègres prêt à être transmis au cabinet de certification d'audits.
+            </p>
+
+            {/* Select Audit Type */}
+            <div className="flex flex-col gap-1.5 mt-2">
+              <label className="text-[9px] font-mono text-emerald-400/80 font-bold uppercase tracking-wider">Norme de Référence</label>
+              <select 
+                value={newReportType}
+                onChange={e => setNewReportType(e.target.value)}
+                className="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-2 text-xs text-white focus:outline-none focus:border-emerald-500 font-semibold cursor-pointer"
+              >
+                <option value="ISO 27001">ISO 27001 Annexes</option>
+                <option value="SOC-2 Type II">SOC-2 Type II</option>
+                <option value="Dossier ESG">Dossier ESG &amp; Sustainability</option>
+              </select>
+            </div>
+
+            {/* Select Date Area */}
+            <div className="flex flex-col gap-1.5">
+              <label className="text-[9px] font-mono text-emerald-400/80 font-bold uppercase tracking-wider">Période Temporelle</label>
+              <select 
+                value={newReportRange}
+                onChange={e => setNewReportRange(e.target.value)}
+                className="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-2 text-xs text-white focus:outline-none focus:border-emerald-500 font-semibold cursor-pointer"
+              >
+                <option value="Semaine active">Semaine en cours (Audit à chaud)</option>
+                <option value="Dernier mois">Dernier mois d'activité</option>
+                <option value="Trimestriel">Dossier Trimestriel Complet</option>
+              </select>
+            </div>
+
+            <div className="flex gap-3 justify-end mt-4">
+              <button
+                type="button"
+                onClick={() => setShowModal(false)}
+                className="px-4 py-2.5 rounded-xl border border-slate-800 text-slate-400 text-xs font-bold transition cursor-pointer hover:bg-slate-900"
+              >
+                Annuler
+              </button>
+              <button
+                type="button"
+                onClick={createReportSim}
+                className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-400 hover:from-emerald-500 hover:to-emerald-300 text-slate-950 text-xs font-black uppercase tracking-wider transition cursor-pointer shadow-lg shadow-emerald-500/10"
+              >
+                Générer
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
     </div>
   );
 }`

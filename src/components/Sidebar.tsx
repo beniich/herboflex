@@ -25,7 +25,10 @@ import {
   Terminal,
   FolderGit,
   Users,
-  FolderCheck
+  FolderCheck,
+  Mail,
+  Globe,
+  Sprout
 } from "lucide-react";
 import { Session } from "../types";
 import BrandLogo from "./BrandLogo";
@@ -48,8 +51,11 @@ export default function Sidebar({
   const tabs = [
     { id: "landing", label: "Accueil Public", icon: Home, roles: ["Guest", "Operator", "CISO", null] },
     { id: "overview", label: "Vue d'ensemble", icon: BarChart3, roles: ["Operator", "CISO"] },
+    { id: "global", label: "Carte de Vue Globale", icon: Globe, roles: ["Operator", "CISO"] },
     { id: "inventory", label: "Inventaire Coffre-Fort", icon: Package, roles: ["Guest", "Operator", "CISO", null] },
+    { id: "botany_bank", label: "Banque Botanique", icon: Sprout, roles: ["Guest", "Operator", "CISO", null] },
     { id: "devices", label: "Gestion IoT", icon: Cpu, roles: ["Operator", "CISO"], badge: alertCount > 0 ? alertCount : undefined },
+    { id: "sensor_config", label: "Configurateur Avancé", icon: Sliders, roles: ["Operator", "CISO"] },
     { id: "performance", label: "Performances Système", icon: Activity, roles: ["Operator", "CISO"] },
     { id: "analytics", label: "Explorateur Télémétrie", icon: LineChart, roles: ["Operator", "CISO"] },
     { id: "sustainability", label: "Durabilité & RSE", icon: Leaf, roles: ["Operator", "CISO"] },
@@ -66,6 +72,7 @@ export default function Sidebar({
     { id: "rbac", label: "Habilitations RBAC", icon: Users, roles: ["Operator", "CISO"] },
     { id: "documents", label: "Registre Preuves", icon: FolderCheck, roles: ["Operator", "CISO"] },
     { id: "backup_restore", label: "Sauvegardes & Restauration", icon: ShieldCheck, roles: ["Operator", "CISO"] },
+    { id: "gmail", label: "Gmail Messagerie", icon: Mail, roles: ["Operator", "CISO"] },
     { id: "api_portal", label: "Portail API Sécurisé", icon: Code, roles: ["Guest", "Operator", "CISO", null] },
     { id: "translator", label: "Traducteur Design", icon: Sparkles, roles: ["Guest", "Operator", "CISO", null] },
     { id: "settings", label: "Paramètres & MFA", icon: SettingsIcon, roles: ["Operator", "CISO"] }
