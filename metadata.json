@@ -1,0 +1,6 @@
+{
+  "name": "Herboferme Compliance Dashboard",
+  "description": "SOC 2 Type II and ISO 27001 regulatory compliance and IoT sensor monitoring dashboard for Herboferme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
